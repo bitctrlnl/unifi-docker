@@ -22,13 +22,13 @@ of the legacy bundled MongoDB setup.
 
 Image tags follow this pattern:
 
--   `10.2.105` = UniFi upstream version
--   `10.2.105.1`, `10.2.105.2`, etc. = image revisions and fixes
+-   `10.3.58` = UniFi upstream version
+-   `10.3.58.1`, `10.3.58.2`, etc. = image revisions and fixes
 
 Example:
 
 ``` bash
-bitctrlnl/unifi:10.2.105.10
+bitctrlnl/unifi:10.3.58.4
 ```
 
 ------------------------------------------------------------------------
